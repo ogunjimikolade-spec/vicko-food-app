@@ -41,8 +41,8 @@ export default function HomePage() {
               <Flame size={16} /> #1 Food Delivery in Doha
             </span>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mt-5">
-              Hungry? <br /> Food is comig <br />
-              <span className="text-yellow-300">in 30 mins.</span>
+              Hungry? <br />worry not<br />
+              <span className="text-yellow-300">food is coming.</span>
             </h1>
             <p className="text-white/80 text-lg mt-4 max-w-md">Order from your favourite restaurants, pay online or on delivery, track your rider live.</p>
             <form action="/search" className="mt-8 flex bg-white rounded-full p-1.5 shadow-xl max-w-lg">
@@ -53,7 +53,7 @@ export default function HomePage() {
               <button className="bg-gray-900 text-white px-6 py-3 rounded-full font-medium">Search</button>
             </form>
             <div className="flex flex-wrap gap-4 mt-6 text-sm text-white/90">
-              <span className="flex items-center gap-1.5"><Bike size={16} /> Free delivery over $25</span>
+              <span className="flex items-center gap-1.5"><Bike size={16} /> Free delivery over QAR25</span>
               <span className="flex items-center gap-1.5"><Clock size={16} /> 30 min avg</span>
               <span className="flex items-center gap-1.5"><Star size={16} /> 4.8 rating</span>
             </div>

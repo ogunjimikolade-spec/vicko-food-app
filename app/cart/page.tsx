@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import Image from "next/image";
 import { Trash2, Plus, Minus, ShoppingCart } from "lucide-react";
 import { useCart } from "../context/CartContext";
@@ -9,7 +10,21 @@ export default function CartPage() {
   const subtotal = items.reduce((s, i) => s + i.price * i.qty, 0);
   const delivery = items.length > 0 ? 10 : 0;
   const total = subtotal + delivery;
-
+  const router = useRouter();
+  const handleCheckout = async() => {
+    const response = await fetch("/api/checkout", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ items }),
+    });
+    if (response.ok) {
+      clearCart();
+      alert("Checkout successful!");
+      router.push("/orders");
+    } else {
+      alert("Checkout failed. Please try again.");
+    }
+  };
   if (items.length === 0) return (
     <main className="max-w-7xl mx-auto px-4 py-20 text-center">
       <ShoppingCart size={48} className="mx-auto text-gray-300" />
@@ -34,7 +49,6 @@ export default function CartPage() {
               </div>
               <div className="flex-1 min-w-0">
                 <h3 className="font-bold truncate">{item.name}</h3>
-                <p className="text-sm text-gray-500">{item.restaurantName}</p>
                 <p className="font-bold mt-1">QAR {item.price * item.qty}</p>
               </div>
               <div className="flex items-center gap-2">
@@ -54,7 +68,7 @@ export default function CartPage() {
           <div className="flex justify-between"><span className="text-gray-500">Delivery</span><span>QAR {delivery}.00</span></div>
           <div className="border-t pt-3 flex justify-between font-bold"><span>Total</span><span>QAR {total}.00</span></div>
         </div>
-        <button className="w-full bg-orange-600 text-white py-3 rounded-full font-medium text-sm mt-5">Checkout • QAR {total}.00</button>
+        <button onClick={handleCheckout} className="w-full bg-orange-600 text-white py-3 rounded-full font-medium text-sm mt-5">Checkout • QAR {total}.00</button>
         <Link href="/foods" className="block text-center text-sm text-gray-500 mt-3">Continue Shopping</Link>
       </div>
     </main>

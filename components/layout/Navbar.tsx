@@ -22,7 +22,7 @@ export default function Navbar() {
         <button className="hidden md:flex items-center gap-1.5 text-sm text-gray-600"><MapPin size={16} className="text-orange-600" /><span className="font-medium">Doha, Qatar</span></button>
         <nav className="hidden lg:flex items-center gap-6 text-sm font-medium">
           <Link href="/restaurants" className="hover:text-orange-600">Restaurants</Link>
-          <Link href="/foods" className="hover:text-orange-600">Foods</Link>
+          <Link href="/orders" className="hover:text-orange-600">Orders</Link>
         </nav>
         <div className="flex items-center gap-3">
           <Link href="/cart" className="p-2 hover:bg-gray-100 rounded-full"><ShoppingCart size={22} /></Link>
@@ -41,7 +41,7 @@ export default function Navbar() {
       {open && (
         <div className="lg:hidden border-t bg-white px-4 py-4 space-y-1">
           <Link href="/restaurants" onClick={() => setOpen(false)} className="block py-2.5 px-3 rounded-lg hover:bg-gray-50 font-medium">Restaurants</Link>
-          <Link href="/foods" onClick={() => setOpen(false)} className="block py-2.5 px-3 rounded-lg hover:bg-gray-50 font-medium">Foods</Link>
+          <Link href="/orders" onClick={() => setOpen(false)} className="block py-2.5 px-3 rounded-lg hover:bg-gray-50 font-medium">Orders</Link>
             
           {session?.user ? (
             <div className="flex items-center gap-3">
