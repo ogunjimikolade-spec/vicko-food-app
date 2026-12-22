@@ -15,12 +15,12 @@ export default function CartPage() {
     const response = await fetch("/api/checkout", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ items }),
+      body: JSON.stringify({ items, total }),
     });
     if (response.ok) {
       clearCart();
       alert("Checkout successful!");
-      router.push("/orders");
+      router.push("/orders-success");
     } else {
       alert("Checkout failed. Please try again.");
     }
