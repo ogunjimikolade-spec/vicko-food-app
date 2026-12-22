@@ -71,7 +71,7 @@ export default function HomePage() {
         <div className="flex items-end justify-between mb-6">
           <div>
             <h2 className="text-2xl sm:text-3xl font-bold">Browse by Category</h2>
-            <p className="text-gray-500">what do you want to eat today?</p>
+            <p className="text-gray-500">What do you want to eat today?</p>
           </div>
           <Link href="/foods" className="hidden sm:flex items-center gap-1 text-orange-400 font-medium">View all <ArrowRight size={16} /></Link>
         </div>

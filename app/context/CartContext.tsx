@@ -32,7 +32,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
     setLoaded(true);
   }, []);
 
-  // SAVE: anytime cart change, save am
+  // SAVE: anytime cart change, save 
   useEffect(() => {
     if (loaded) localStorage.setItem("foodhub-cart", JSON.stringify(items));
   }, [items, loaded]);
