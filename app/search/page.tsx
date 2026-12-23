@@ -14,7 +14,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
   const query = q.trim().toLowerCase();
   const results = query ? foods.filter(f => [f.name, f.category, f.restaurantName].join(" ").toLowerCase().includes(query)) : foods;
   return (
-    <main className="max-w-7xl mx-auto px-4 py-8">
+    <main className="bg-pink-400 max-w-7xl mx-auto px-4 py-8">
       <h1 className="text-3xl font-extrabold">Search results{q ? ` for “${q}”` : ""}</h1>
       <p className="text-gray-500 mt-2">{results.length} found</p>
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
