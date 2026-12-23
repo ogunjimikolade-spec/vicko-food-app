@@ -27,7 +27,7 @@ export default function FoodCard({ food }: { food: any }) {
         <div className="flex justify-between items-center mt-4">
           <span className="font-bold text-lg">QAR {food.price}</span>
           <button
-            onClick={() => addToCart({ id: food.id, name: food.name, image: food.image, price: food.price, restaurantName: food.restaurantName })}
+            onClick={() => addToCart({ id: food.id, name: food.name, image: food.image, price: food.price })}
             className="flex items-center gap-1 bg-orange-600 text-white px-4 py-2 rounded-full text-sm hover:bg-orange-700"
           >
             Add <Plus size={16} />
