@@ -63,7 +63,7 @@ const foods = [
 export default function FoodsPage() {
   const [activeCategory, setActiveCategory] = useState("All");
 
-  const categories = ["All", "Burgers", "Pizza", "Sushi", "Desserts"];
+  const categories = ["All", "Burgers", "Pizza", "Sushi", "Indian", "Drinks"];
 
   // THIS NA THE MAGIC - filter foods by category
   const filteredFoods =
