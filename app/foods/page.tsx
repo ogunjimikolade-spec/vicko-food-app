@@ -1,7 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import FoodCard from "@/components/food/FoodCard";
+import { useSearchParams } from "next/navigation";
+import { Dessert } from "lucide-react";
 
 const foods = [
   {
@@ -63,7 +65,15 @@ const foods = [
 export default function FoodsPage() {
   const [activeCategory, setActiveCategory] = useState("All");
 
-  const categories = ["All", "Burgers", "Pizza", "Sushi", "Indian", "Drinks"];
+  const categories = ["All", "Burgers", "Pizza", "Sushi", "Indian", "Desserts", "Drinks"];
+  const searchParams = useSearchParams();
+  useEffect(() => {
+    const category = searchParams.get("category");
+    if (category) {
+      const match = categories.find((cat) => cat.toLowerCase() === category.toLowerCase());
+      if (match) setActiveCategory(match);
+    }
+  }, [searchParams]);
 
   // THIS NA THE MAGIC - filter foods by category
   const filteredFoods =
