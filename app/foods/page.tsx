@@ -1,9 +1,10 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, Suspense  } from "react";
 import FoodCard from "@/components/food/FoodCard";
 import { useSearchParams } from "next/navigation";
-import { Dessert } from "lucide-react";
+
+
 
 const foods = [
   {
@@ -62,7 +63,7 @@ const foods = [
   },
 ];
 
-export default function FoodsPage() {
+function FoodsContent() {
   const [activeCategory, setActiveCategory] = useState("All");
 
   const categories = ["All", "Burgers", "Pizza", "Sushi", "Indian", "Desserts", "Drinks"];
@@ -118,5 +119,12 @@ export default function FoodsPage() {
         </p>
       )}
     </main>
+  );
+}
+export default function FoodsPage() {
+  return (
+    <Suspense fallback={<p className="text-center text-gray-500 mt-10">Loading foods...</p>}>
+      <FoodsContent />
+    </Suspense>
   );
 }
