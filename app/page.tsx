@@ -10,12 +10,12 @@ import { Search, MapPin, Clock, Star, Flame, ArrowRight, Bike } from "lucide-rea
 
 
 const categories = [
-  { id: "1", name: "Burgers", image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400", count: 24 },
-  { id: "2", name: "Pizza", image: "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400", count: 18 },
-  { id: "3", name: "Sushi", image: "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=400", count: 12 },
-  { id: "4", name: "Indian", image: "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400", count: 15 },
-  { id: "5", name: "Desserts", image: "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400", count: 20 },
-  { id: "6", name: "Drinks", image: "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=400", count: 10 },
+  { id: "1", name: "Burgers", image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400", count: 1 },
+  { id: "2", name: "Pizza", image: "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400", count: 1 },
+  { id: "3", name: "Sushi", image: "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=400", count: 1 },
+  { id: "4", name: "Indian", image: "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400", count: 1 },
+  { id: "5", name: "Desserts", image: "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400", count: 1 },
+  { id: "6", name: "Drinks", image: "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=400", count: 1 },
 ];
 
 const restaurants = [
