@@ -38,7 +38,7 @@ const foods = [
     price: 48,
     rating: 4.6,
     restaurantName: "Spice Garden",
-    category: "Desserts",
+    category: "Indian",
   },
   {
     id: "5",
@@ -56,7 +56,7 @@ const foods = [
     price: 18,
     rating: 4.5,
     restaurantName: "Fresh Juice Bar",
-    category: "Desserts",
+    category: "Drinks",
   },
 ];
 
